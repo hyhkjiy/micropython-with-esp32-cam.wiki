@@ -40,13 +40,13 @@ Setup Espressif toolchain according to instructions [here](https://docs.espressi
 Clone the [esp32-camera-for-micropython](https://github.com/tsaarni/esp32-camera-for-micropython) repository under ESP-IDF components sub-directory
 
     cd $MICROPYTHON/esp-idf/components
-    git clone https://github.com/tsaarni/esp32-camera-for-micropython.git esp32-camera
+    git clone https://github.com/hyhkjiy/esp32-camera-for-micropython.git esp32-camera
     export ESPIDF=~/packages/micropython/esp-idf
 
 Clone the [micropython-with-esp32-cam](https://github.com/tsaarni/micropython-with-esp32-cam) repository, which is the fork of MicroPython with the camera module implementation
 
     cd $MICROPYTHON
-    git clone https://github.com/tsaarni/micropython-with-esp32-cam.git
+    git clone https://github.com/hyhkjiy/micropython-with-esp32-cam.git
     git submodule update --init
 
 And finally compile the esp32 port of MicroPython
