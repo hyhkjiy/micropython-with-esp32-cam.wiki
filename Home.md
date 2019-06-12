@@ -1,4 +1,5 @@
 # MicroPython on ESP32-CAM with OV2640 camera support
+The wiki is fork, origin see [this](https://github.com/tsaarni/micropython-with-esp32-cam/wiki).
 
 ![Imgur](https://i.imgur.com/8v4lsjd.jpg)
 
